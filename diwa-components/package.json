@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@floating-ui/dom": "^1.7.6",
-    "@stencil/core": "~4.43.3",
+    "@stencil/core": "~4.45.5",
     "lucide": "^0.577.0"
   },
   "devDependencies": {

@@ -9,6 +9,7 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@stencil/core": "^4.45.5",
     "@types/react-syntax-highlighter": "^15.5.13",
     "next": "^16.0.0",
     "react": "^19.1.0",
